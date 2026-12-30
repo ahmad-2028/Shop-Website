@@ -11,8 +11,3 @@ A static storefront for browsing the apps and downloads in this repository.
 ## Preview
 
 Open `index.html` in a browser to view the storefront.
-
-## Pending assets
-
-The Sanchaye Online card references app downloads and screenshots that have not
-been added yet. Those files will be added when that work is ready.
