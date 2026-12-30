@@ -1,4 +1,4 @@
-# Store
+# Shop
 
 A static storefront for browsing the apps and downloads in this repository.
 
