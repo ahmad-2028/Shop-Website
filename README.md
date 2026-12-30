@@ -1,4 +1,4 @@
-# Ahmad's Store
+# Store
 
 A static storefront for browsing the apps and downloads in this repository.
 
